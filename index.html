@@ -10,18 +10,18 @@
 
 <style>
   :root {
-    --topic-black:    #0E0B09;
-    --topic-burgundy: #7B2D2D;
-    --topic-gold:     #C4933A;
-    --topic-cream:    #F4EFE6;
-    --topic-linen:    #EAE4D8;
-    --text-primary:   #1A1410;
-    --text-secondary: #5C4F47;
-    --text-muted:     #8C7E75;
-    --text-inverse:   #F4EFE6;
-    --border-subtle:  rgba(0,0,0,0.08);
-    --overlay-dark:   rgba(14, 11, 9, 0.62);
-    --overlay-deeper: rgba(14, 11, 9, 0.78);
+    --topic-black:    #1C1C1C;
+    --topic-teal:     #1DBFBA;
+    --topic-red:      #CC2020;
+    --topic-cream:    #F5F5F5;
+    --topic-linen:    #EEEEEE;
+    --text-primary:   #1C1C1C;
+    --text-secondary: #444444;
+    --text-muted:     #888888;
+    --text-inverse:   #FFFFFF;
+    --border-subtle:  rgba(0,0,0,0.09);
+    --overlay-dark:   rgba(28, 28, 28, 0.62);
+    --overlay-deeper: rgba(28, 28, 28, 0.80);
   }
 
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -31,7 +31,7 @@
   body {
     font-family: 'DM Sans', sans-serif;
     font-weight: 400;
-    background: var(--topic-cream);
+    background: #FFFFFF;
     color: var(--text-primary);
     overflow-x: hidden;
   }
@@ -68,7 +68,7 @@
     text-decoration: none;
     transition: color 0.2s;
   }
-  .topbar a:hover { color: var(--topic-gold); }
+  .topbar a:hover { color: var(--topic-teal); }
 
   /* ─── NAVBAR ─── */
   .navbar {
@@ -131,7 +131,7 @@
     left: 0;
     width: 0;
     height: 1px;
-    background: var(--topic-burgundy);
+    background: var(--topic-teal);
     transition: width 0.3s ease;
   }
 
@@ -139,7 +139,7 @@
   .nav-links a:hover::after { width: 100%; }
 
   .nav-cta {
-    background: var(--topic-burgundy);
+    background: var(--topic-red);
     color: var(--text-inverse) !important;
     padding: 0.6rem 1.4rem;
     font-size: 0.82rem !important;
@@ -151,7 +151,7 @@
     display: inline-block;
   }
   .nav-cta::after { display: none !important; }
-  .nav-cta:hover { background: #6a2424 !important; transform: translateY(-1px); }
+  .nav-cta:hover { background: #a81a1a !important; transform: translateY(-1px); }
 
   /* ─── HERO ─── */
   .hero {
@@ -226,7 +226,7 @@
     font-size: 0.72rem;
     letter-spacing: 0.2em;
     text-transform: uppercase;
-    color: var(--topic-gold);
+    color: var(--topic-teal);
     margin-bottom: 1.8rem;
     opacity: 0;
     animation: fadeUp 0.8s ease 0.3s forwards;
@@ -276,7 +276,7 @@
   }
 
   .btn-primary {
-    background: var(--topic-burgundy);
+    background: var(--topic-red);
     color: var(--text-inverse);
     padding: 0.9rem 2.2rem;
     font-size: 0.82rem;
@@ -287,7 +287,7 @@
     transition: background 0.25s, transform 0.25s;
     display: inline-block;
   }
-  .btn-primary:hover { background: #6a2424; transform: translateY(-2px); }
+  .btn-primary:hover { background: #a81a1a; transform: translateY(-2px); }
 
   .btn-outline {
     background: transparent;
@@ -345,7 +345,7 @@
     transition: background 0.3s, transform 0.3s;
   }
   .hero-dot.active {
-    background: var(--topic-gold);
+    background: var(--topic-teal);
     transform: scale(1.4);
   }
 
@@ -376,7 +376,7 @@
     background: rgba(244,239,230,0.2);
   }
   .strip-item a {
-    color: var(--topic-gold);
+    color: var(--topic-teal);
     text-decoration: none;
     transition: opacity 0.2s;
   }
@@ -404,13 +404,13 @@
 
   .welcome-left h2 em {
     font-style: italic;
-    color: var(--topic-burgundy);
+    color: var(--topic-teal);
   }
 
   .section-rule {
     width: 48px;
     height: 2px;
-    background: var(--topic-gold);
+    background: var(--topic-teal);
     margin-bottom: 2rem;
   }
 
@@ -426,7 +426,7 @@
     display: inline-flex;
     align-items: center;
     gap: 0.5rem;
-    color: var(--topic-burgundy);
+    color: var(--topic-teal);
     font-size: 0.85rem;
     font-weight: 500;
     letter-spacing: 0.08em;
@@ -441,7 +441,7 @@
     left: 0;
     width: 0;
     height: 1.5px;
-    background: var(--topic-burgundy);
+    background: var(--topic-teal);
     transition: width 0.35s ease;
   }
   .text-link:hover::after { width: 100%; }
@@ -468,7 +468,7 @@
     left: -20px;
     width: 120px;
     height: 120px;
-    border: 1.5px solid var(--topic-gold);
+    border: 1.5px solid var(--topic-teal);
     z-index: -1;
   }
 
@@ -488,7 +488,7 @@
     font-size: 0.68rem;
     letter-spacing: 0.2em;
     text-transform: uppercase;
-    color: var(--topic-gold);
+    color: var(--topic-teal);
     margin-bottom: 0.8rem;
   }
 
@@ -533,7 +533,7 @@
     left: 0;
     right: 0;
     padding: 2.5rem;
-    background: linear-gradient(transparent, rgba(14,11,9,0.92));
+    background: linear-gradient(transparent, rgba(28,28,28,0.92));
   }
 
   .series-label {
@@ -541,7 +541,7 @@
     font-size: 0.65rem;
     letter-spacing: 0.2em;
     text-transform: uppercase;
-    color: var(--topic-gold);
+    color: var(--topic-teal);
     margin-bottom: 0.6rem;
   }
 
@@ -580,7 +580,7 @@
   }
 
   .happening-card.new-here {
-    background: var(--topic-burgundy);
+    background: var(--topic-red);
     color: var(--text-inverse);
   }
 
@@ -646,7 +646,7 @@
   .live-video-placeholder {
     position: absolute;
     inset: 0;
-    background: linear-gradient(135deg, #1a1410 0%, #2a1a10 100%);
+    background: linear-gradient(135deg, #1C1C1C 0%, #1C1C1C 100%);
     display: flex;
     align-items: center;
     justify-content: center;
@@ -665,16 +665,16 @@
     cursor: pointer;
     transition: border-color 0.25s, transform 0.25s;
   }
-  .play-btn:hover { border-color: var(--topic-gold); transform: scale(1.08); }
+  .play-btn:hover { border-color: var(--topic-teal); transform: scale(1.08); }
   .play-btn svg { margin-left: 4px; }
 
   .live-badge {
     display: inline-flex;
     align-items: center;
     gap: 0.4rem;
-    background: rgba(123,45,45,0.3);
-    border: 1px solid var(--topic-burgundy);
-    color: #e07070;
+    background: rgba(204,32,32,0.2);
+    border: 1px solid var(--topic-teal);
+    color: #CC2020;
     padding: 0.35rem 0.75rem;
     font-family: 'DM Mono', monospace;
     font-size: 0.62rem;
@@ -686,7 +686,7 @@
     width: 6px;
     height: 6px;
     border-radius: 50%;
-    background: #e07070;
+    background: #CC2020;
     animation: pulse-dot 1.5s ease-in-out infinite;
   }
 
@@ -697,7 +697,7 @@
     font-size: 0.68rem;
     letter-spacing: 0.2em;
     text-transform: uppercase;
-    color: var(--topic-gold);
+    color: var(--topic-teal);
     margin-bottom: 1.2rem;
   }
 
@@ -720,7 +720,7 @@
   .live-ctas { display: flex; flex-direction: column; gap: 0.8rem; align-items: flex-start; }
 
   .btn-gold {
-    background: var(--topic-gold);
+    background: var(--topic-teal);
     color: var(--topic-black);
     padding: 0.85rem 2rem;
     font-size: 0.8rem;
@@ -731,7 +731,7 @@
     transition: background 0.25s, transform 0.25s;
     display: inline-block;
   }
-  .btn-gold:hover { background: #d4a24a; transform: translateY(-1px); }
+  .btn-gold:hover { background: #22d4ce; transform: translateY(-1px); }
 
   /* ─── MINISTRIES ─── */
   .ministries {
@@ -769,14 +769,14 @@
     content: '';
     position: absolute;
     inset: 0;
-    background: linear-gradient(to top, rgba(14,11,9,0.85) 0%, rgba(14,11,9,0.1) 60%, transparent 100%);
+    background: linear-gradient(to top, rgba(28,28,28,0.85) 0%, rgba(28,28,28,0.1) 60%, transparent 100%);
     transition: background 0.4s;
     z-index: 1;
   }
 
   .ministry-card:hover img { transform: scale(1.05); }
   .ministry-card:hover::after {
-    background: linear-gradient(to top, rgba(14,11,9,0.95) 0%, rgba(14,11,9,0.4) 60%, rgba(14,11,9,0.1) 100%);
+    background: linear-gradient(to top, rgba(28,28,28,0.95) 0%, rgba(28,28,28,0.4) 60%, rgba(28,28,28,0.1) 100%);
   }
 
   .ministry-content {
@@ -792,7 +792,7 @@
     font-size: 0.6rem;
     letter-spacing: 0.2em;
     text-transform: uppercase;
-    color: var(--topic-gold);
+    color: var(--topic-teal);
     margin-bottom: 0.4rem;
   }
 
@@ -829,7 +829,7 @@
     text-decoration: none;
     transition: color 0.25s, gap 0.25s;
   }
-  .ministry-card:hover .ministry-arrow { color: var(--topic-gold); gap: 0.7rem; }
+  .ministry-card:hover .ministry-arrow { color: var(--topic-teal); gap: 0.7rem; }
 
   /* ─── VISION STATEMENT ─── */
   .vision {
@@ -847,7 +847,7 @@
     transform: translate(-50%, -50%);
     width: 600px;
     height: 600px;
-    background: radial-gradient(circle, rgba(196,147,58,0.04) 0%, transparent 70%);
+    background: radial-gradient(circle, rgba(29,191,186,0.04) 0%, transparent 70%);
     pointer-events: none;
   }
 
@@ -860,7 +860,7 @@
   .vision-quote-mark {
     font-family: 'Cormorant Garamond', serif;
     font-size: 6rem;
-    color: var(--topic-gold);
+    color: var(--topic-teal);
     opacity: 0.3;
     line-height: 0.5;
     margin-bottom: 1.5rem;
@@ -899,7 +899,7 @@
     font-family: 'Cormorant Garamond', serif;
     font-size: 2.4rem;
     font-weight: 600;
-    color: var(--topic-gold);
+    color: var(--topic-teal);
     display: block;
     margin-bottom: 0.4rem;
   }
@@ -917,7 +917,7 @@
   /* ─── EVENTS ─── */
   .events {
     padding: 6rem 5vw;
-    background: var(--topic-cream);
+    background: #FFFFFF;
   }
 
   .events-grid {
@@ -955,7 +955,7 @@
     position: absolute;
     top: 1rem;
     left: 1rem;
-    background: var(--topic-gold);
+    background: var(--topic-teal);
     color: var(--topic-black);
     padding: 0.4rem 0.7rem;
     text-align: center;
@@ -985,7 +985,7 @@
     font-size: 0.6rem;
     letter-spacing: 0.15em;
     text-transform: uppercase;
-    color: var(--topic-burgundy);
+    color: var(--topic-teal);
     margin-bottom: 0.5rem;
   }
 
@@ -1031,7 +1031,7 @@
   .testimonial-quote-mark {
     font-family: 'Cormorant Garamond', serif;
     font-size: 5rem;
-    color: var(--topic-gold);
+    color: var(--topic-teal);
     opacity: 0.5;
     line-height: 0.5;
     margin-bottom: 1.5rem;
@@ -1067,11 +1067,11 @@
     width: 6px;
     height: 6px;
     border-radius: 50%;
-    background: rgba(26,20,16,0.2);
+    background: rgba(28,28,28,0.2);
     cursor: pointer;
     transition: background 0.25s, transform 0.25s;
   }
-  .t-dot.active { background: var(--topic-gold); transform: scale(1.4); }
+  .t-dot.active { background: var(--topic-teal); transform: scale(1.4); }
 
   /* ─── GIVE TEASER ─── */
   .give {
@@ -1186,7 +1186,7 @@
     transition: border-color 0.25s, color 0.25s;
     font-size: 0.9rem;
   }
-  .social-link:hover { border-color: var(--topic-gold); color: var(--topic-gold); }
+  .social-link:hover { border-color: var(--topic-teal); color: var(--topic-teal); }
 
   .footer-col-title {
     font-family: 'DM Mono', monospace;
@@ -1225,7 +1225,7 @@
     text-decoration: none;
     transition: color 0.2s;
   }
-  .footer-contact a:hover { color: var(--topic-gold); }
+  .footer-contact a:hover { color: var(--topic-teal); }
 
   .footer-bottom {
     max-width: 1300px;
@@ -1291,7 +1291,7 @@
   .divider-line {
     width: 60px;
     height: 1.5px;
-    background: var(--topic-gold);
+    background: var(--topic-teal);
     margin: 0 auto 1rem;
   }
 
@@ -1324,9 +1324,12 @@
 
 <!-- ─── NAVBAR ─── -->
 <nav class="navbar">
-  <a href="/" class="nav-logo">
-    <span>Temple of Praise International</span>
-    The TOPIC
+  <a href="/" class="nav-logo" style="flex-direction:row;align-items:center;gap:0.7rem;">
+    <img src="/mnt/user-data/uploads/IMG_2410.jpeg" alt="The TOPIC" style="height:38px;width:38px;object-fit:contain;border-radius:4px;" />
+    <span style="display:flex;flex-direction:column;">
+      <span style="font-family:'DM Mono',monospace;font-size:0.58rem;letter-spacing:0.18em;text-transform:uppercase;color:var(--text-muted);font-weight:400;margin-bottom:1px;">Temple of Praise Intl.</span>
+      <span style="font-family:'Cormorant Garamond',serif;font-weight:700;font-size:1.25rem;color:var(--topic-black);letter-spacing:0.04em;">The TOPIC</span>
+    </span>
   </a>
   <ul class="nav-links">
     <li><a href="/">Home</a></li>
@@ -1392,7 +1395,7 @@
   <div class="welcome">
     <div class="welcome-left reveal">
       <div class="section-rule"></div>
-      <h2>A church for<br/>the <em>curious,</em><br/>the broken,<br/>and the seeking.</h2>
+      <h2>A place for<br/>the <em>curious,</em><br/>the hopeful,<br/>and the open.</h2>
       <a href="/about" class="text-link">
         Learn More About Us <span class="text-link-arrow">→</span>
       </a>
@@ -1407,7 +1410,7 @@
         <div class="welcome-image-accent"></div>
       </div>
       <p style="margin-top: 2rem; font-size: 1.0rem; font-weight: 300; color: var(--text-secondary); line-height: 1.85; margin-bottom: 1rem;">
-        The TOPIC isn't a destination — it's a beginning. We're a community of real people figuring out faith together, anchored in the truth of Scripture and genuinely glad you're here.
+        Whether you grew up in church or have never set foot in one — you'll feel at home here. We're a community of everyday people on the same journey, and we're genuinely glad you found us.
       </p>
     </div>
   </div>
@@ -1429,8 +1432,8 @@
       <div class="happening-main-content">
         <p class="series-label">Current Series</p>
         <h3>Kingdom Come</h3>
-        <p>What does it mean to pray "Thy kingdom come" and actually mean it? This series is changing everything.</p>
-        <a href="/watch" class="card-cta" style="color: var(--topic-gold);">Watch Latest Message →</a>
+        <p>A fresh look at what it means to live with purpose, hope, and something worth holding onto.</p>
+        <a href="/watch" class="card-cta" style="color: var(--topic-teal);">Watch Latest Message →</a>
       </div>
     </div>
 
@@ -1438,7 +1441,7 @@
       <div>
         <p class="card-tag">Upcoming Event</p>
         <h4>Men's Breakfast</h4>
-        <p>Join us for food, fellowship, and a word of encouragement. All men welcome.</p>
+        <p>Good food, good people, and a conversation worth having. Everyone welcome.</p>
       </div>
       <div>
         <p style="font-family:'DM Mono',monospace; font-size:0.65rem; letter-spacing:0.12em; color:rgba(244,239,230,0.4); text-transform:uppercase; margin-bottom:0.7rem;">Sat, Mar 15 · 8:00 AM</p>
@@ -1449,7 +1452,7 @@
     <div class="happening-card new-here reveal reveal-delay-2">
       <div>
         <p class="card-tag">First Time?</p>
-        <h4>New Here?<br/>We've been<br/>expecting you.</h4>
+        <h4>New Here?<br/>You're going to<br/>feel right at home.</h4>
       </div>
       <a href="/visit" class="card-cta">Plan Your Visit →</a>
     </div>
@@ -1481,10 +1484,10 @@
       <p class="live-label">Online Church</p>
       <h2>Watch<br/>With Us</h2>
       <p>
-        Join us live every Sunday morning — or catch up anytime in our message archive. Miss a Sunday? We've got you.
+        Watch live every Sunday morning from wherever you are — or catch up on any message at any time. No catch-up guilt here.
       </p>
       <div class="live-ctas">
-        <a href="/watch" class="btn-gold">Watch Live →</a>
+        <a href="/watch" class="btn-teal">Watch Live →</a>
         <a href="/watch" class="text-link" style="color:rgba(244,239,230,0.55);">
           Browse Messages <span class="text-link-arrow">→</span>
         </a>
@@ -1505,7 +1508,7 @@
       <div class="ministry-content">
         <p class="ministry-tag">Ministry</p>
         <h3>Children</h3>
-        <p>A safe, joyful environment where kids encounter faith in age-appropriate ways.</p>
+        <p>A safe, fun environment where kids can learn, grow, and make great friends.</p>
         <a href="/ministries/children" class="ministry-arrow">Explore <span>→</span></a>
       </div>
     </div>
@@ -1514,7 +1517,7 @@
       <div class="ministry-content">
         <p class="ministry-tag">Ministry</p>
         <h3>Youth</h3>
-        <p>For teens navigating faith, identity, and purpose in a complex world.</p>
+        <p>A space where teens can ask real questions, be themselves, and actually belong.</p>
         <a href="/ministries/youth" class="ministry-arrow">Explore <span>→</span></a>
       </div>
     </div>
@@ -1523,7 +1526,7 @@
       <div class="ministry-content">
         <p class="ministry-tag">Ministry</p>
         <h3>Men</h3>
-        <p>Brotherhood, accountability, and growth built around Scripture and real life.</p>
+        <p>Real conversations, genuine friendships, and the kind of community every man needs.</p>
         <a href="/ministries/men" class="ministry-arrow">Explore <span>→</span></a>
       </div>
     </div>
@@ -1532,7 +1535,7 @@
       <div class="ministry-content">
         <p class="ministry-tag">Ministry</p>
         <h3>Women</h3>
-        <p>A sisterhood of prayer, encouragement, and deep community.</p>
+        <p>A warm circle of women who show up for each other — in the good times and the hard ones.</p>
         <a href="/ministries/women" class="ministry-arrow">Explore <span>→</span></a>
       </div>
     </div>
@@ -1544,9 +1547,9 @@
   <div class="vision-inner reveal">
     <span class="vision-quote-mark">"</span>
     <blockquote>
-      We exist to make disciples who make disciples —
-      rooted in Scripture, shaped by worship,
-      sent into the world.
+      We believe faith is better together —
+      so we show up, serve one another,
+      and make our community better for everyone in it.
     </blockquote>
     <div class="vision-stats">
       <div class="vision-stat">
@@ -1650,8 +1653,8 @@
     <div class="testimonial-slide">
       <span class="testimonial-quote-mark">"</span>
       <blockquote>
-        The TOPIC isn't a perfect church. It's a real one.<br/>
-        That's exactly what I needed.
+        I wasn't sure what to expect. What I found was<br/>
+        a room full of real, genuine people. That's rare.
       </blockquote>
       <p class="testimonial-attribution">— Danielle M. &nbsp;·&nbsp; Member since 2021</p>
     </div>
@@ -1682,12 +1685,12 @@
   </div>
   <div class="give-content reveal">
     <p class="live-label" style="margin-bottom:1.2rem;">Generosity</p>
-    <h2>Your Generosity<br/>Moves the Gospel<br/>Forward.</h2>
+    <h2>Every Gift<br/>Makes a Real<br/>Difference.</h2>
     <p>
-      Giving at The TOPIC supports ministry, missions, and community right here in Beltsville — and around the world.
+      Your generosity helps us serve our neighbors, support families, and show up for our community in Beltsville and beyond.
     </p>
     <div class="give-ctas">
-      <a href="https://tithe.ly" target="_blank" rel="noopener" class="btn-gold">Give Now →</a>
+      <a href="https://tithe.ly" target="_blank" rel="noopener" class="btn-teal">Give Now →</a>
       <a href="/give" class="btn-outline">Learn About Giving</a>
     </div>
   </div>
@@ -1697,9 +1700,9 @@
 <footer>
   <div class="footer-grid">
     <div class="footer-brand">
-      <a href="/" class="footer-logo">The TOPIC</a>
+      <a href="/" class="footer-logo" style="display:flex;align-items:center;gap:0.6rem;text-decoration:none;"><img src="/mnt/user-data/uploads/IMG_2410.jpeg" alt="The TOPIC logo" style="height:32px;width:32px;object-fit:contain;border-radius:3px;"/><span style="font-family:'Cormorant Garamond',serif;font-weight:700;font-size:1.4rem;color:var(--text-inverse);">The TOPIC</span></a>
       <span class="footer-tagline">Temple of Praise International Church</span>
-      <p>A community of real people, anchored in Scripture, genuinely glad you're here.</p>
+      <p>A welcoming community where everyone has a seat at the table. We're so glad you're here.</p>
       <div class="social-row">
         <a href="#" class="social-link" aria-label="Instagram">
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
@@ -1741,7 +1744,7 @@
         11301 Rhode Island Ave<br/>
         Beltsville, MD 20705<br/><br/>
         <a href="tel:3019374867">(301) 937-4TOP</a><br/>
-        <a href="mailto:office@gotothetopic.com">office@gotothetopic.com</a>
+        <a href="/cdn-cgi/l/email-protection#caa5acaca3a9af8aada5bea5bea2afbea5baa3a9e4a9a5a7"><span class="__cf_email__" data-cfemail="177871717e74725770786378637f726378677e743974787a">[email&#160;protected]</span></a>
       </p>
     </div>
   </div>
@@ -1752,7 +1755,7 @@
   </div>
 </footer>
 
-<script>
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
   // ─── HERO SLIDESHOW ───
   let currentSlide = 0;
   const slides = document.querySelectorAll('.hero-slide');
@@ -1795,14 +1798,3 @@
   // ─── SCROLL REVEAL ───
   const observer = new IntersectionObserver((entries) => {
     entries.forEach(e => {
-      if (e.isIntersecting) {
-        e.target.classList.add('visible');
-        observer.unobserve(e.target);
-      }
-    });
-  }, { threshold: 0.12 });
-
-  document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
-</script>
-</body>
-</html>
